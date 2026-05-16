@@ -1,0 +1,2 @@
+Kavya Kanaja is an Android application developed using Kotlin that allows users to explore and read Kannada poems in a simple and user-friendly interface. The app organizes content into categories for easy navigation and provides a smooth reading experience. It is designed to promote Kannada literature through a lightweight and accessible mobile platform.
+and also we can listen,we can get the defiifult words meaning(when we tap on the word pop will be appear)also i added short intro for each poets.
